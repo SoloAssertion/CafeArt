@@ -1,0 +1,523 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Browse our full menu of premium specialty coffee, tea, and artisan pastries at The Artisan Roast.">
+    <meta name="keywords" content="coffee menu, espresso, cappuccino, latte, pastries, tea, specialty drinks">
+    
+    <!-- Open Graph -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Our Menu - The Artisan Roast">
+    <meta property="og:description" content="Browse our full menu of premium specialty coffee, tea, and artisan pastries.">
+    <meta property="og:url" content="https://theartisanroast.com/menu">
+    
+    <!-- Canonical -->
+    <link rel="canonical" href="https://theartisanroast.com/menu">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='45' fill='%23C85A3A'/><text x='50' y='60' font-size='60' font-weight='bold' text-anchor='middle' fill='%23FFF8F0' font-family='serif'>☕</text></svg>">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700&family=Raleway:wght@400;500;600;700&family=Fredoka+One&display=swap" rel="stylesheet">
+    
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="styles.css">
+    
+    <title>Our Menu - The Artisan Roast | Premium Coffee & Pastries</title>
+    
+    <!-- Structured Data - Product Schema -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Restaurant",
+        "name": "The Artisan Roast",
+        "url": "https://theartisanroast.com",
+        "menu": "https://theartisanroast.com/menu"
+    }
+    </script>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" role="navigation" aria-label="Main navigation">
+        <div class="navbar-container">
+            <div class="navbar-brand">
+                <a href="/" class="logo" aria-label="The Artisan Roast - Home">
+                    <span class="logo-icon">☕</span>
+                    <span class="logo-text">The Artisan Roast</span>
+                </a>
+            </div>
+            
+            <button class="hamburger" id="hamburger" aria-label="Toggle navigation menu" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            
+            <ul class="nav-menu" id="navMenu" role="menubar">
+                <li><a href="/" class="nav-link" role="menuitem">Home</a></li>
+                <li><a href="/menu.html" class="nav-link active" role="menuitem">Menu</a></li>
+                <li><a href="/about.html" class="nav-link" role="menuitem">About</a></li>
+                <li><a href="/contact.html" class="nav-link" role="menuitem">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main role="main">
+        <!-- Menu Hero -->
+        <section class="menu-hero" aria-label="Menu page header">
+            <div class="menu-hero-content">
+                <h1>Our Menu</h1>
+                <p class="hero-subtitle">Discover our carefully curated selection of premium coffee, tea, and pastries</p>
+            </div>
+        </section>
+
+        <!-- Category Filter -->
+        <section class="menu-section" aria-label="Menu categories">
+            <div class="section-container">
+                <div class="category-filter" role="tablist">
+                    <button class="category-btn active" data-category="all" role="tab" aria-selected="true">All Items</button>
+                    <button class="category-btn" data-category="coffee" role="tab" aria-selected="false">Coffee</button>
+                    <button class="category-btn" data-category="tea" role="tab" aria-selected="false">Tea</button>
+                    <button class="category-btn" data-category="pastries" role="tab" aria-selected="false">Pastries</button>
+                    <button class="category-btn" data-category="breakfast" role="tab" aria-selected="false">Breakfast</button>
+                </div>
+
+                <!-- Menu Grid -->
+                <div class="bento-grid menu-grid">
+                    <!-- COFFEE SECTION -->
+                    
+                    <!-- Espresso -->
+                    <div class="menu-card small" data-category="coffee">
+                        <div class="card-image">
+                            <span class="card-icon">☕</span>
+                        </div>
+                        <h3>Espresso</h3>
+                        <p class="price">$2.50</p>
+                        <p class="description">Rich, bold, and perfectly extracted single shot</p>
+                        <p class="dietary">Vegan</p>
+                    </div>
+
+                    <!-- Americano -->
+                    <div class="menu-card small" data-category="coffee">
+                        <div class="card-image">
+                            <span class="card-icon">☕</span>
+                        </div>
+                        <h3>Americano</h3>
+                        <p class="price">$3.00</p>
+                        <p class="description">Espresso with hot water for a smooth, full-bodied taste</p>
+                        <p class="dietary">Vegan</p>
+                    </div>
+
+                    <!-- Cappuccino -->
+                    <div class="menu-card small" data-category="coffee">
+                        <div class="card-image">
+                            <span class="card-icon">🥛</span>
+                        </div>
+                        <h3>Cappuccino</h3>
+                        <p class="price">$3.80</p>
+                        <p class="description">Equal parts espresso, steamed milk, and velvety foam</p>
+                        <p class="dietary">Dairy</p>
+                    </div>
+
+                    <!-- Latte (Featured) -->
+                    <div class="menu-card medium featured" data-category="coffee">
+                        <div class="card-image">
+                            <img src="https://d2xsxph8kpxj0f.cloudfront.net/310519663715759413/MJeuJkUFMR9CV84vqFwTaE/hero-coffee-latte-art-jGkeec8KNHMFQxeguEZXSe.webp" alt="Signature latte with latte art" loading="lazy" decoding="async">
+                        </div>
+                        <div class="card-content">
+                            <h3>Signature Latte</h3>
+                            <p class="price">$4.20</p>
+                            <p class="description">Velvety steamed milk with premium espresso. Our most popular drink.</p>
+                            <p class="dietary">Dairy</p>
+                        </div>
+                    </div>
+
+                    <!-- Macchiato -->
+                    <div class="menu-card small" data-category="coffee">
+                        <div class="card-image">
+                            <span class="card-icon">☕</span>
+                        </div>
+                        <h3>Macchiato</h3>
+                        <p class="price">$3.50</p>
+                        <p class="description">Espresso "marked" with a touch of steamed milk</p>
+                        <p class="dietary">Dairy</p>
+                    </div>
+
+                    <!-- Mocha -->
+                    <div class="menu-card small" data-category="coffee">
+                        <div class="card-image">
+                            <span class="card-icon">🍫</span>
+                        </div>
+                        <h3>Mocha</h3>
+                        <p class="price">$4.50</p>
+                        <p class="description">Espresso with steamed milk and rich chocolate</p>
+                        <p class="dietary">Dairy</p>
+                    </div>
+
+                    <!-- Cortado -->
+                    <div class="menu-card small" data-category="coffee">
+                        <div class="card-image">
+                            <span class="card-icon">☕</span>
+                        </div>
+                        <h3>Cortado</h3>
+                        <p class="price">$3.30</p>
+                        <p class="description">Equal parts espresso and steamed milk</p>
+                        <p class="dietary">Dairy</p>
+                    </div>
+
+                    <!-- TEA SECTION -->
+                    
+                    <!-- Earl Grey -->
+                    <div class="menu-card small" data-category="tea">
+                        <div class="card-image">
+                            <span class="card-icon">🫖</span>
+                        </div>
+                        <h3>Earl Grey</h3>
+                        <p class="price">$3.20</p>
+                        <p class="description">Classic black tea with bergamot essence</p>
+                        <p class="dietary">Vegan</p>
+                    </div>
+
+                    <!-- Green Tea -->
+                    <div class="menu-card small" data-category="tea">
+                        <div class="card-image">
+                            <span class="card-icon">🫖</span>
+                        </div>
+                        <h3>Green Tea</h3>
+                        <p class="price">$3.00</p>
+                        <p class="description">Fresh, delicate green tea with a light taste</p>
+                        <p class="dietary">Vegan</p>
+                    </div>
+
+                    <!-- Herbal Tea -->
+                    <div class="menu-card small" data-category="tea">
+                        <div class="card-image">
+                            <span class="card-icon">🌿</span>
+                        </div>
+                        <h3>Herbal Tea</h3>
+                        <p class="price">$3.50</p>
+                        <p class="description">Soothing blend of chamomile, mint, and lavender</p>
+                        <p class="dietary">Vegan</p>
+                    </div>
+
+                    <!-- PASTRIES SECTION -->
+                    
+                    <!-- Croissant -->
+                    <div class="menu-card small" data-category="pastries">
+                        <div class="card-image">
+                            <span class="card-icon">🥐</span>
+                        </div>
+                        <h3>Croissant</h3>
+                        <p class="price">$4.50</p>
+                        <p class="description">Buttery, flaky, and perfectly golden</p>
+                        <p class="dietary">Dairy, Gluten</p>
+                    </div>
+
+                    <!-- Pain au Chocolat -->
+                    <div class="menu-card small" data-category="pastries">
+                        <div class="card-image">
+                            <span class="card-icon">🍫</span>
+                        </div>
+                        <h3>Pain au Chocolat</h3>
+                        <p class="price">$4.80</p>
+                        <p class="description">Warm chocolate layers in crispy pastry</p>
+                        <p class="dietary">Dairy, Gluten</p>
+                    </div>
+
+                    <!-- Almond Croissant -->
+                    <div class="menu-card small" data-category="pastries">
+                        <div class="card-image">
+                            <span class="card-icon">🥐</span>
+                        </div>
+                        <h3>Almond Croissant</h3>
+                        <p class="price">$5.20</p>
+                        <p class="description">Croissant filled with almond cream and sliced almonds</p>
+                        <p class="dietary">Dairy, Gluten, Nuts</p>
+                    </div>
+
+                    <!-- Artisan Bread (Large Featured) -->
+                    <div class="menu-card large featured" data-category="pastries">
+                        <div class="card-image">
+                            <img src="https://d2xsxph8kpxj0f.cloudfront.net/310519663715759413/MJeuJkUFMR9CV84vqFwTaE/hero-pastries-display-YCy7xswjo8S33UzCa53gXf.webp" alt="Artisan bread and pastries display" loading="lazy" decoding="async">
+                        </div>
+                        <div class="card-content">
+                            <h3>Artisan Bread Selection</h3>
+                            <p class="price">$6.50+</p>
+                            <p class="description">Freshly baked daily with premium ingredients. Choose from sourdough, whole wheat, multigrain, and seasonal specials.</p>
+                            <p class="dietary">Vegan, Gluten</p>
+                        </div>
+                    </div>
+
+                    <!-- BREAKFAST SECTION -->
+                    
+                    <!-- Avocado Toast -->
+                    <div class="menu-card small" data-category="breakfast">
+                        <div class="card-image">
+                            <span class="card-icon">🥑</span>
+                        </div>
+                        <h3>Avocado Toast</h3>
+                        <p class="price">$8.50</p>
+                        <p class="description">Artisan bread with fresh avocado, lemon, and olive oil</p>
+                        <p class="dietary">Vegan, Gluten</p>
+                    </div>
+
+                    <!-- Eggs Benedict -->
+                    <div class="menu-card small" data-category="breakfast">
+                        <div class="card-image">
+                            <span class="card-icon">🍳</span>
+                        </div>
+                        <h3>Eggs Benedict</h3>
+                        <p class="price">$9.50</p>
+                        <p class="description">Poached eggs, hollandaise, and English muffin</p>
+                        <p class="dietary">Dairy, Gluten, Eggs</p>
+                    </div>
+
+                    <!-- Granola Bowl -->
+                    <div class="menu-card small" data-category="breakfast">
+                        <div class="card-image">
+                            <span class="card-icon">🥣</span>
+                        </div>
+                        <h3>Granola Bowl</h3>
+                        <p class="price">$7.50</p>
+                        <p class="description">Greek yogurt, house granola, fresh berries, and honey</p>
+                        <p class="dietary">Dairy, Gluten, Nuts</p>
+                    </div>
+
+                    <!-- Smoked Salmon Bagel -->
+                    <div class="menu-card small" data-category="breakfast">
+                        <div class="card-image">
+                            <span class="card-icon">🐟</span>
+                        </div>
+                        <h3>Smoked Salmon Bagel</h3>
+                        <p class="price">$10.00</p>
+                        <p class="description">Fresh bagel with smoked salmon, cream cheese, capers</p>
+                        <p class="dietary">Dairy, Gluten, Fish</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Customization Guide -->
+        <section class="customization-guide" aria-label="Drink customization options">
+            <div class="section-container">
+                <h2>Customize Your Drink</h2>
+                <p class="section-subtitle">Make it exactly how you like it</p>
+                
+                <div class="customization-grid">
+                    <div class="customization-card">
+                        <h3>Milk Options</h3>
+                        <ul>
+                            <li>Whole Milk</li>
+                            <li>2% Milk</li>
+                            <li>Almond Milk</li>
+                            <li>Oat Milk</li>
+                            <li>Soy Milk</li>
+                            <li>Coconut Milk</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="customization-card">
+                        <h3>Flavor Shots</h3>
+                        <ul>
+                            <li>Vanilla</li>
+                            <li>Caramel</li>
+                            <li>Hazelnut</li>
+                            <li>Cinnamon</li>
+                            <li>Chocolate</li>
+                            <li>Honey</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="customization-card">
+                        <h3>Temperature</h3>
+                        <ul>
+                            <li>Hot</li>
+                            <li>Iced</li>
+                            <li>Blended</li>
+                            <li>Extra Hot</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer role="contentinfo">
+        <div class="footer-container">
+            <div class="footer-section">
+                <h4>The Artisan Roast</h4>
+                <p>123 Artisan Lane<br>Coffee City, CC 12345</p>
+                <p>📞 <a href="tel:+15550123">(555) 0123</a></p>
+                <p>📧 <a href="mailto:hello@theartisanroast.com">hello@theartisanroast.com</a></p>
+            </div>
+            
+            <div class="footer-section">
+                <h4>Hours</h4>
+                <p>Mon-Fri: 7:00 AM - 7:00 PM<br>
+                   Sat: 8:00 AM - 8:00 PM<br>
+                   Sun: 9:00 AM - 6:00 PM</p>
+            </div>
+            
+            <div class="footer-section">
+                <h4>Follow Us</h4>
+                <div class="social-links">
+                    <a href="https://instagram.com/theartisanroast" target="_blank" rel="noopener noreferrer" aria-label="Instagram">Instagram</a>
+                    <a href="https://facebook.com/theartisanroast" target="_blank" rel="noopener noreferrer" aria-label="Facebook">Facebook</a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <p>&copy; 2024 The Artisan Roast. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Stylesheet for Menu Page -->
+    <style>
+        .menu-hero {
+            background: linear-gradient(135deg, #C85A3A 0%, #9CAF88 100%);
+            color: white;
+            padding: 4rem 1rem;
+            text-align: center;
+            margin-top: 60px;
+        }
+
+        .menu-hero h1 {
+            color: white;
+            font-size: 2.8rem;
+            margin-bottom: 1rem;
+        }
+
+        .category-filter {
+            display: flex;
+            gap: 1rem;
+            justify-content: center;
+            flex-wrap: wrap;
+            margin-bottom: 3rem;
+            scroll-behavior: smooth;
+        }
+
+        .category-btn {
+            padding: 0.75rem 1.5rem;
+            background-color: #F5F1ED;
+            border: 2px solid #E8E6E1;
+            border-radius: 4px;
+            font-weight: 600;
+            color: #3E2723;
+            cursor: pointer;
+            transition: all 200ms cubic-bezier(0.23, 1, 0.32, 1);
+        }
+
+        .category-btn:hover {
+            border-color: #C85A3A;
+            color: #C85A3A;
+        }
+
+        .category-btn.active {
+            background-color: #C85A3A;
+            border-color: #C85A3A;
+            color: white;
+        }
+
+        .menu-grid {
+            margin-bottom: 3rem;
+        }
+
+        .dietary {
+            font-size: 0.8rem;
+            color: #9CAF88;
+            font-weight: 600;
+            margin-top: 0.5rem;
+        }
+
+        .customization-guide {
+            background-color: #F5F1ED;
+            padding: 3rem 0;
+        }
+
+        .customization-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+
+        .customization-card {
+            background-color: white;
+            padding: 2rem;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(62, 39, 35, 0.08);
+        }
+
+        .customization-card h3 {
+            color: #C85A3A;
+            margin-bottom: 1rem;
+        }
+
+        .customization-card ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        .customization-card li {
+            padding: 0.5rem 0;
+            color: #3E2723;
+            border-bottom: 1px solid #E8E6E1;
+        }
+
+        .customization-card li:last-child {
+            border-bottom: none;
+        }
+
+        @media (max-width: 768px) {
+            .menu-hero h1 {
+                font-size: 2rem;
+            }
+
+            .category-filter {
+                gap: 0.5rem;
+            }
+
+            .category-btn {
+                padding: 0.6rem 1rem;
+                font-size: 0.9rem;
+            }
+        }
+    </style>
+
+    <!-- JavaScript -->
+    <script src="script.js" defer></script>
+    <script>
+        // Category filter functionality
+        document.addEventListener('DOMContentLoaded', function() {
+            const categoryBtns = document.querySelectorAll('.category-btn');
+            const menuCards = document.querySelectorAll('.menu-card');
+
+            categoryBtns.forEach(btn => {
+                btn.addEventListener('click', function() {
+                    const category = this.dataset.category;
+
+                    // Update active button
+                    categoryBtns.forEach(b => b.classList.remove('active'));
+                    this.classList.add('active');
+
+                    // Filter cards
+                    menuCards.forEach(card => {
+                        if (category === 'all' || card.dataset.category === category) {
+                            card.style.display = 'block';
+                            card.style.animation = 'fadeIn 0.3s ease-out';
+                        } else {
+                            card.style.display = 'none';
+                        }
+                    });
+                });
+            });
+        });
+    </script>
+</body>
+</html>
